@@ -1,19 +1,16 @@
 #import "@preview/basic-resume:0.2.9": *
 
 // Put your personal information here, replacing mine
-#let name = "Stephen Xu"
-#let location = "San Diego, CA"
-#let email = "stxu@hmc.edu"
-#let github = "github.com/stuxf"
-#let linkedin = "linkedin.com/in/stuxf"
-#let phone = "+1 (xxx) xxx-xxxx"
-#let personal-site = "stuxf.dev"
+#let name = "Zaid Alsaheb"
+#let location = "Madrid, ES"
+#let email = "zaidksaheb@gmail.com"
+#let github = "github.com/haxybaxy"
+#let linkedin = "linkedin.com/in/zaidalsaheb"
+#let phone = "+34 6699xxxxx"
+#let personal-site = "zaidalsaheb.com"
 
 #show: resume.with(
   author: name,
-  // All the lines below are optional.
-  // For example, if you want to to hide your phone number:
-  // feel free to comment those lines out and they will not show.
   location: location,
   email: email,
   github: github,
